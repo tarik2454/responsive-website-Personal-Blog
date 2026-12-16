@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "description": "tarik2454",
   "author": "tarik2454",
-  "scripts": {
-    "deploy": "gh-pages -d dist"
-  },
+  "scripts": {},
   "devDependencies": {
     "@babel/core": "^7.17.2",
     "@babel/preset-env": "^7.16.11",
@@ -14,7 +12,6 @@
     "babel-preset-env": "^1.7.0",
     "browser-sync": "^2.27.7",
     "del": "^6.0.0",
-    "gh-pages": "^5.0.0",
     "gulp": "^4.0.2",
     "gulp-autoprefixer": "^8.0.0",
     "gulp-babel": "^8.0.0",

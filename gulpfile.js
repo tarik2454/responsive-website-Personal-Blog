@@ -18,7 +18,6 @@ const webpack = require('webpack');
 const webpackStream = require('webpack-stream');
 const browserSync = require('browser-sync').create();
 const sourcemaps = require('gulp-sourcemaps');
-const ghpages = require('gh-pages');
 
 /* Paths */
 const srcPath = 'src/';
@@ -252,8 +251,6 @@ function clean(cb) {
 
   cb();
 }
-
-ghpages.publish('dist', function (err) {});
 
 function watchFiles() {
   gulp.watch([path.watch.html], html);
